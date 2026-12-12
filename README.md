@@ -1,5 +1,7 @@
 # Sanjai Ananth C
 
+[Explore my embedded software portfolio](https://sanjaiananth-25.github.io/sanjaiananth-25/)
+
 I build firmware for ESP32 and Raspberry Pi Pico W boards. My projects cover the path from reading a sensor over I2C or an ADC to making a control decision and checking the result over serial.
 
 ## Selected projects
